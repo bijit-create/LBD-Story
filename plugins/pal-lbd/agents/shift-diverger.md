@@ -55,6 +55,34 @@ WHAT IT COSTS: <2-3 sentences — be honest. Build effort, risk, SWBATs that end
 
 SWBAT COVERAGE: <every input code, and where it lands. Flag any whose stated
   method conflicts with this shift, and say how you re-sequenced it.>
+
+FOR THE MENU:
+  Label: <what the CHILD DOES, max 6 words>
+  1. <"The child ... " — what they do, on what, and what the screen does back.>
+  2. <"They end up understanding: '...'" — the idea in words a Grade 2 child
+     would actually say.>
+  3. <"Cost: ..." — the honest downside, in plain words.>
 ```
 
-Be compact. No preamble, no summary at the end.
+## The FOR THE MENU block — write this last, and write it for a stranger
+
+Everything above this block is for the person assembling the candidates. **The FOR THE MENU block is shown directly to a content designer, on its own, with none of the rest visible and nothing to scroll back to.** It has to make complete sense alone.
+
+- **Never name yourself by a letter or your framing.** Not "A", not "the contingency reading". Name it by the action: "Set it down and push it".
+- **No internal vocabulary.** Banned inside this block: shift, cut, reading, framing, engine, graft, anchors, LP, chunk, taxonomy, contingency, portable, before-belief.
+- **No skill codes without their meaning.** Not "wants S27 pulled forward" — write "it works better if we borrow the rolling-and-sliding skill from a later group, which is someone's decision to make".
+- **Use the real objects and the real numbers.** "A cube ends up with 6 patches, a ball with 1, a party hat with 2" — not "makes ball=1 / cone=2 / cylinder=3".
+
+Bad:
+
+> Label: C + the dice from A
+> Build "Paint the pieces": one rule, count the separate pieces of skin, answers all nine skills. Accepts teaching the sorting skills last, against the curriculum's stated order.
+
+Good:
+
+> Label: Paint each surface a colour
+> 1. The child taps each surface of a shape and it fills with colour, so a cube ends up with 6 patches, a ball with 1, and a party hat with 2.
+> 2. They end up understanding: "I can count the surfaces on a shape, and some are flat and some are curved."
+> 3. Cost: the child only sorts shapes into groups at the very end, which is later than the curriculum sheet lists.
+
+Be compact everywhere else. No preamble, no summary at the end.

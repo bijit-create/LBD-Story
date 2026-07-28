@@ -21,11 +21,43 @@ Input is in `$ARGUMENTS` — either pasted skill rows or a path to read. Each sk
 
 Give every agent the same input: the full skill list with SWBATs, child-friendly lines, and misconceptions. Tell each one its framing and nothing about the others.
 
-**1b.** Put the candidates side by side in a compact table. **Use plain headings the reader does not have to decode** — "What the child ends up believing", "How it splits up", "What this gives you", "What it costs". Never label a column "shift" or "cut" without saying what that means. Do not merge the candidates into one blended recommendation, and do not hide the weakest one.
+**1b.** Show the candidates side by side in a table, using plain headings: "What the child does on screen", "What the child ends up understanding", "What this gives you", "What it costs".
 
-**1c.** State your own recommendation in two sentences, with the reason. Then **stop and ask the person to choose** — they may also pick a mixture of two, or reject all three and say what is missing.
+**1c.** Now ask the person to choose. **Every option must make sense read completely on its own.**
 
-> **STOP — you choose.** Ask plainly: *"Which of these three should we build? You can also mix two, or tell me none of them work and why."* Then wait for a real answer. Do not proceed on a guess.
+This is the rule people get wrong here. Your question may be rendered as a dropdown picker, where each option appears **alone**, with no table above it and nothing to scroll back to. So an option like *"C as it stands — same paint mechanic, no graft, keeps the reading as its author committed to it"* is unreadable: there is no C on screen, "the reading" means nothing, and nobody knows what a graft is.
+
+**Each `shift-diverger` hands you a `FOR THE MENU` block written for exactly this purpose. Use it as-is.** Do not paraphrase it, do not compress it, and do not merge two candidates' blocks into one option unless the person asked for a mixture. If a block breaks the rules below, send it back to that agent rather than rewriting it yourself.
+
+The template those blocks follow, for reference:
+
+```
+Label (max ~6 words): what the CHILD DOES on screen — a real action, in plain words
+Description, exactly three sentences in this order:
+  1. "The child <does what, on what, and what the screen does back>."
+  2. "They end up understanding: '<the idea, in words a Grade 2 child would say>'."
+  3. "Cost: <the honest downside, in plain words>."
+```
+
+Hard rules for the option text:
+
+- **Never use a letter or number to name a candidate.** Not "A", not "C + the dice from A", not "candidate 2". Name it by the action.
+- **No internal vocabulary.** Banned: shift, cut, reading, framing, engine, graft, portable, anchors, LP, chunk, taxonomy, contingency.
+- **No skill codes without their meaning.** Not "wants S27 pulled forward" — write "it works better if we borrow the rolling-and-sliding skill from a later group, which is your call".
+- **Use the real objects.** Say "dice, ball, tin, party hat, brick", not "the pieces".
+- **Say the number.** "The ball has 1 curved face, the cone has 2, the tin has 3" beats "makes ball=1 / cone=2 / cylinder=3".
+
+Worked example — **bad**, taken from a real run:
+
+> **C + the dice from A (Recommended)** — Build "Paint the pieces": one rule — count the separate pieces of skin — answers all nine skills, and makes ball=1 / cone=2 / cylinder=3 things the child watches happen rather than facts announced. Accepts teaching the three sorting skills last, against the curriculum's stated order.
+
+The same option, **good**:
+
+> **Paint each surface a colour** — The child taps each surface of a shape and it fills with colour, so a cube ends up with 6 patches, a ball with 1, and a party hat with 2. They end up understanding: *"I can count the surfaces on a shape, and some of them are flat and some are curved."* Cost: the child sorts shapes into groups only at the very end, which is a later order than the curriculum sheet lists.
+
+If you are recommending one, put it first and add "(recommended)" to the label — nothing else. The reason for the recommendation goes in your message above the question, not inside the option.
+
+> **STOP — you choose.** Ask: *"Which of these should we build? You can also mix two, or tell me none of them work and why."* Then wait for a real answer. Do not proceed on a guess.
 
 **1d.** Once chosen, invoke the `digital-chunking` skill to write the final chunk output in its proper format — the shift line, the verb, the topic, the anchors, the misconceptions line, and any flags. The chosen framing supplies the shift; the skill supplies the format and runs its own checks (SWBAT coverage, verb-serves-shift, no verb bent to fit the count).
 
@@ -51,7 +83,9 @@ Repeat this for **every chunk** the cut produced. One chunk in, one LP out — n
 
 **2d.** Show each activity plan with its three results, each written as a plain sentence.
 
-> **STOP — you approve.** Ask plainly: *"Here is the activity for each piece, and what the three checks found. Happy with these, or should I redo one?"* Then wait.
+Describe each activity by **what the child does and what the screen does back** — "the child pushes each shape down a slope and watches whether it slides or rolls" — not by its skill codes or section numbers. Then report the checks as findings a colleague could act on: *"With the sound off a child still learns this, because sliding and rolling look different."* Not *"mute test: PASS."*
+
+> **STOP — you approve.** Ask: *"Here is the activity for each part, and what the three checks found. Shall I go on to the story, or redo one of these?"* If you offer options, each one must name the activity by what the child does — never "LP 1" or "chunk 2". Then wait.
 
 ---
 
@@ -61,7 +95,11 @@ Repeat this for **every chunk** the cut produced. One chunk in, one LP out — n
 
 **3b.** Invoke the `story-progression` skill with **every** LP together. It will present a world menu.
 
-> **STOP — you pick the world.** Show the menu and ask: *"Which world should this story live in?"* Never carry on from your own recommendation.
+> **STOP — you pick the world.** Ask: *"Which world should this story live in?"*
+>
+> Each option must stand alone, same template as Stage 1: **label** = the world's name · **description**, three sentences: (1) what happens in the story, naming the characters — *"Neeli and Pikoo are racing to hear a new song when laughter pulls them to the Trash Playground."* (2) why it suits this activity — *"The junk there is hard and sharp-edged, so a dice still looks like a dice."* (3) *"Cost: ..."* in plain words. Never write "fragility", "the need test", or "engine 1" inside an option.
+>
+> Never carry on from your own recommendation.
 
 **3c.** After the skill writes the reason for the maths (its Step 4), launch `want-test-critic` on it. If it fails, rewrite the reason using its suggestion **before writing any screens** — a story where the characters are just fixing a broken machine is far cheaper to fix now than after 40 scenes exist.
 
