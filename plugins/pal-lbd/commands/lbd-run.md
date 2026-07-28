@@ -3,6 +3,17 @@ description: Build a whole storybook from one Learning Objective's skills. Paste
 argument-hint: <paste the skill rows, or a file path> [--framings N] [--per-screen]
 ---
 
+<!-- writing-rule -->
+## Writing rule
+
+**The reader is a stranger, and the vocabulary is not yours to choose.**
+
+Everything you show a person must read plainly to someone who has no other document open and cannot ask you a question. No internal shorthand — not shift, cut, reading, framing, engine, graft, lint, adversarial, fragility, verdict, LP, chunk, section numbers, or a bare skill code without its meaning. Full sentences, one idea each. Name the real objects and the real numbers. Every option in a menu must make sense read completely alone.
+
+Where you write words a child will hear or read, use the curriculum sheet's own vocabulary — surface, face, corner, flat, curved — never a synonym you preferred.
+
+Full statement and the real failures behind this: `WRITING.md` at the plugin root.
+
 You are running the PAL LBD pipeline for **one teaching goal**. Three stages, three human decisions. Do not skip a checkpoint and do not decide on the human's behalf.
 
 Input is in `$ARGUMENTS` — either pasted skill rows or a path to read. Each skill should have: skill code, SWBAT, child-friendly phrasing, and the curriculum's **Common Misconceptions** entry.

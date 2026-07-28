@@ -42,6 +42,8 @@ Then `/lbd-run` with an LO's skills pasted in.
 
 Requires Claude Code (CLI, desktop, or claude.ai/code). Runs on your Claude subscription — no API key.
 
+**→ How everything here is written: [WRITING.md](plugins/pal-lbd/WRITING.md)** — one principle, applied to both the words children read and the words colleagues read.
+
 ## Input format
 
 Skills need four things. The fourth is the one people forget:

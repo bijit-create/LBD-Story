@@ -3,6 +3,17 @@ name: lp-generation
 description: Turn one chunk (output of digital-chunking) into a one-page Learning Progression (LP) — a design spec for a bare-bone Learning by Doing activity (LBD). The LP describes the math, the activity flow, the manipulative, and the error/feedback table — but NOT story, world, or characters (those come in story progression). Trigger phrases — "write the LP for this chunk", "generate an LP", "turn this chunk into a lesson progression", "design the LBD spec", "draft a bare-bone LBD", "make the LP". Also trigger when the user pastes a chunk (verb, topic, description, anchors) and asks what to build next, or has just finished digital-chunking. Use this skill whenever the user mentions LP, lesson progression, or LBD design, even if they don't say "LP" explicitly. Do NOT use for chunking (use digital-chunking), story design, or LBD v2 (the story-dressed version).
 ---
 
+<!-- writing-rule -->
+## Writing rule
+
+**The reader is a stranger, and the vocabulary is not yours to choose.**
+
+Use the curriculum sheet's own words in everything you write for children — the shift, the topic, the rounds, the title, the dialogue. If the sheet says **surface**, write surface. If it says **face**, write face. If it says **corner**, do not write vertex. Never coin a livelier synonym for something the curriculum already names: an invented word reads like a unifying idea and is really a second vocabulary the child must learn, appearing in none of their materials. If the sheet has no word for what you need, flag it rather than inventing one.
+
+In anything a colleague reads, use ordinary English — no internal shorthand (shift, cut, engine, lint, adversarial, fragility, chunk, LP, section numbers, bare skill codes).
+
+Full statement and the real failures behind this: `WRITING.md` at the plugin root.
+
 # LP Generation
 
 ## What this skill does
