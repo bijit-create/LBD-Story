@@ -210,6 +210,8 @@ Write the **kind** of response, not the exact words. The LBD designer writes the
 **Rules:**
 
 1. Repeat the target word. If teaching "thinner", the response says "thinner" again — not "narrower". A synonym is just another unknown word for the child. Use a visual (arrow, animation, side-by-side comparison) to show what "thinner" means.
+
+   **This rule governs the whole LP, not just the feedback lines.** The target words come from the chunk's SWBATs and child-friendly phrasings, and they are the words the child meets in the lesson, on the worksheet and in the test. Use them in the topic, the intended learning, the round descriptions, the LP's own title — everywhere. Do not coin a livelier synonym for a thing the curriculum already names: if the sheet says **surface**, write surface; if it says **face**, write face; if it says **corner**, do not write vertex. An invented word reads as a unifying idea and is really a second vocabulary the child has to learn, present in none of their materials. If the curriculum's words genuinely cannot express the design, flag it rather than inventing one.
 2. Refer only to objects on the current screen. Don't say "fits in your hand" or "like one page" — those don't generalise to every object.
 3. For words about size, length, weight, area, or capacity: in the first rounds, the difference between objects must be at least 2× (the "big" item is at least twice the "small" one) AND the objects must be the same kind (don't compare a small elephant to a big mouse).
 4. Capture only wrong actions the child takes on screen. Deeper math misunderstandings need a separate research-backed library — not in this section.
@@ -245,6 +247,7 @@ Don't fill these in. The story team does.
 # Checklist before writing the LP
 
 - **Shift copied into Section 1, and Section 3 produces it?** Say in one line how the activity turns the before-belief into the after-belief.
+- **Only the curriculum's vocabulary?** Scan the whole LP — title, topic, intended learning, rounds, feedback — for any word naming a maths thing that does not appear in the chunk's SWBATs or child-friendly lines. If you find one, replace it with the sheet's word or flag that the sheet lacks a word for it.
 - **Does the child do the judging?** For each documented misconception, name the round and the action where a child holding that belief would visibly do something different. If you cannot name one, the screen is performing the answer — go back to 3b.
 - **Is every documented misconception reachable?** Watch for *omission* errors ("misses the cylinder") in particular: a round that hands over one object and demands one placement can never express leaving something out. Omission needs a round showing several objects with a **Done** button, so that finishing without acting is possible.
 - **Mute test passed?** Words deleted, the activity still teaches.

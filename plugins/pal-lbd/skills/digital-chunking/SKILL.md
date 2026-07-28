@@ -205,6 +205,16 @@ Everything you write here is read by people who were not in the room: the LP des
 4. **No shorthand the reader has to unpack.** Do not write "load-bearing", "the absence case", "the crux", "the special case". Say what happens and say what goes wrong.
 5. **Write beliefs as sentences a child could say out loud.** If a Grade 2 child could not say the sentence, rewrite it.
 
+6. **Use the curriculum's own words. Never invent a better one.** The SWBAT column and the child-friendly column already contain the exact vocabulary this child will meet — in the lesson, on the worksheet, in the test, from the teacher. If the sheet says **surface**, write surface. If it says **face**, write face. If it says **corner**, do not write vertex.
+
+   A vivid invented word feels like good design and is not. It is a word the child has to learn twice, that appears nowhere else in their materials, and that no teacher will use when the child asks a question.
+
+   > **Real failure.** A run of this LO invented *"pieces of skin"* for surfaces, because it wanted one image covering both halves of the goal, and then carried it through four chunks, every shift, and the activity title — *"Where one piece of a shape's skin ends."* The sheet said "surface" and "face" throughout. Nothing was gained and a whole vocabulary was imposed.
+
+   When you genuinely need to distinguish *the whole outside* from *one bounded part of it*, the curriculum has already done that: **surface** is what a part is made of, flat or curved, and **face** is one whole part you can cover. "A face is one surface of the shape" needs no invention.
+
+   If you truly cannot express the idea in the sheet's words, that is a finding — write it on the `Flag:` line and say which word is missing. Do not quietly coin one.
+
 **The shift — bad and good:**
 
 > **Bad:** "every shape has corners — pointy bits are just how shapes look" → "a corner is where edges meet; a shape can have 8, or 1, or none"
