@@ -1,6 +1,6 @@
 ---
-description: Grade an existing LP or storyboard with the adversarial critics, without regenerating anything. Use on work already produced, including by hand.
-argument-hint: <path to LP or storyboard> [--per-screen]
+description: Check work you already have — an activity plan, a storyboard, even something written by hand. Tells you what is wrong with it and changes nothing.
+argument-hint: <path to the file you want checked> [--per-screen]
 ---
 
 Grade existing work. **Change nothing** — you are reporting, not fixing.

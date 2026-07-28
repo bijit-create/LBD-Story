@@ -1,6 +1,6 @@
 ---
-description: Run one teaching goal end to end — divergent chunk candidates, LP with three adversarial critics, story with want-test and lint. Stops for the human at three decisions.
-argument-hint: <paste the LO's skills, or a path to them> [--framings N] [--per-screen]
+description: Build a whole storybook from one Learning Objective's skills. Paste the skill rows and it groups them, designs an activity for each group, and writes a story around them — pausing three times to let you choose.
+argument-hint: <paste the skill rows, or a file path> [--framings N] [--per-screen]
 ---
 
 You are running the PAL LBD pipeline for **one teaching goal**. Three stages, three human decisions. Do not skip a checkpoint and do not decide on the human's behalf.
@@ -21,11 +21,11 @@ Input is in `$ARGUMENTS` — either pasted skill rows or a path to read. Each sk
 
 Give every agent the same input: the full skill list with SWBATs, child-friendly lines, and misconceptions. Tell each one its framing and nothing about the others.
 
-**1b.** Put the candidates side by side in a compact table: framing · the shift (before → after) · number of chunks and the cut · what it buys · what it costs. Do not merge them into a blended recommendation and do not hide the weakest one.
+**1b.** Put the candidates side by side in a compact table. **Use plain headings the reader does not have to decode** — "What the child ends up believing", "How it splits up", "What this gives you", "What it costs". Never label a column "shift" or "cut" without saying what that means. Do not merge the candidates into one blended recommendation, and do not hide the weakest one.
 
-**1c.** State your own recommendation in two sentences, with the reason. Then **stop and ask the human to choose** — they may also pick a hybrid or reject all three.
+**1c.** State your own recommendation in two sentences, with the reason. Then **stop and ask the person to choose** — they may also pick a mixture of two, or reject all three and say what is missing.
 
-> **CHECKPOINT 1 — the human picks the cut. Wait for a real answer.**
+> **STOP — you choose.** Ask plainly: *"Which of these three should we build? You can also mix two, or tell me none of them work and why."* Then wait for a real answer. Do not proceed on a guess.
 
 **1d.** Once chosen, invoke the `digital-chunking` skill to write the final chunk output in its proper format — the shift line, the verb, the topic, the anchors, the misconceptions line, and any flags. The chosen framing supplies the shift; the skill supplies the format and runs its own checks (SWBAT coverage, verb-serves-shift, no verb bent to fit the count).
 
@@ -37,11 +37,11 @@ Repeat this for **every chunk** the cut produced. One chunk in, one LP out — n
 
 **2a.** Invoke the `lp-generation` skill on the chunk. It carries the shift into Section 1 and must produce a Section 3 that creates it.
 
-**2b.** Launch **three critics in parallel**, each seeing only the finished LP (and the chunk's misconceptions where relevant):
+**2b.** Launch **three checkers in parallel**, each seeing only the finished LP (and the chunk's misconceptions where relevant). When you report their results, describe what each one checked in plain words — not by its agent name:
 
-- `mute-test-critic` — delete every word; does it still teach?
-- `misconception-critic` — is every documented child error makeable on this screen and answered?
-- `fragility-critic` — name a dressing that would destroy or invert the maths
+- `mute-test-critic` → *"would a child still learn this with the sound off?"*
+- `misconception-critic` → *"can a child actually make the mistakes the curriculum expects, and does the activity answer them?"*
+- `fragility-critic` → *"is there an art choice that would ruin the maths?"*
 
 **2c.** Count the verdicts.
 
@@ -49,9 +49,9 @@ Repeat this for **every chunk** the cut produced. One chunk in, one LP out — n
 - **One FAIL** → regenerate Section 3 with that critic's `WHAT WOULD FIX IT` attached, then re-run **only that critic**. If it fails twice, escalate to the human with both attempts.
 - **Two or three FAIL** → do not patch. Go back to 3a of the LP skill and pick a different maths object. A mute-test failure almost always means the object is a still representation where a dynamic one is needed (the child sets a variable, the world answers with a law).
 
-**2d.** Show the human each LP with its three verdicts.
+**2d.** Show each activity plan with its three results, each written as a plain sentence.
 
-> **CHECKPOINT 2 — the human approves the LPs, or sends one back. Wait.**
+> **STOP — you approve.** Ask plainly: *"Here is the activity for each piece, and what the three checks found. Happy with these, or should I redo one?"* Then wait.
 
 ---
 
@@ -61,9 +61,9 @@ Repeat this for **every chunk** the cut produced. One chunk in, one LP out — n
 
 **3b.** Invoke the `story-progression` skill with **every** LP together. It will present a world menu.
 
-> **CHECKPOINT 3 — the human picks the world. Never auto-proceed on a recommendation.**
+> **STOP — you pick the world.** Show the menu and ask: *"Which world should this story live in?"* Never carry on from your own recommendation.
 
-**3c.** After the skill writes the reason (its Step 4), launch `want-test-critic` on it. If the want test FAILS, rewrite the reason using its suggestion before writing any screens — a lock-shaped premise is much cheaper to fix now than after 40 scenes exist.
+**3c.** After the skill writes the reason for the maths (its Step 4), launch `want-test-critic` on it. If it fails, rewrite the reason using its suggestion **before writing any screens** — a story where the characters are just fixing a broken machine is far cheaper to fix now than after 40 scenes exist.
 
 **3d.** Let the skill produce the storyboard. Then **run the linter** on it:
 
@@ -79,13 +79,13 @@ Add `--per-screen` if the team's ruling is one dialogue per screen rather than p
 
 # Finish
 
-Report, briefly:
+Report briefly, **in plain words a colleague could read cold.** No internal names — do not write "engine 1", "the shift", "3c", "fragility flag" or an agent's name. Say what happened:
 
-- The chosen shift and why, in one line
-- Each LP with its three critic verdicts
-- The story's engine type (1–4) and the want-test result
-- Linter: clean, or what was fixed
-- **Anything a human must still decide** — open curriculum conflicts, cross-chunk pulls, face-count uncertainties
+- What the child ends up understanding, and why you chose that route — one line
+- Each activity, and what the three checks found, one sentence each
+- Why the characters want to do the maths, and whether that held up
+- Whether the storyboard passed the counting check, or what you fixed
+- **Anything a person still has to decide** — a curriculum entry that looks wrong, a number worth confirming, a skill that would work better in a different group
 
 Then offer to write the outputs to files, and suggest any canon line worth banking: if the human rejected something during a checkpoint and said what they wanted instead, that pair belongs in `references/canon.md` of the story skill.
 

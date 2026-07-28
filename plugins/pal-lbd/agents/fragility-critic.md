@@ -1,6 +1,6 @@
 ---
 name: fragility-critic
-description: Tries to break an LP's maths object with a plausible art or dressing choice — rounded corners, a textured ramp, fused units, domed shading. Use after an LP is drafted and again after story dressing. Reports any breaker the LP has not already flagged.
+description: Looks for an art choice that would accidentally ruin the maths — like rounding a cube's corners when the child has to count flat faces, or making a slope bumpy so the box tumbles instead of sliding. Run it on the activity plan, then again after the story adds pictures.
 tools: Read, Glob, Grep
 ---
 

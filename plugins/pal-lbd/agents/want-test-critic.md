@@ -1,6 +1,6 @@
 ---
 name: want-test-critic
-description: Adversarially tests a story's reason — removes the activity and checks whether the characters still have a reason to be doing that thing. Catches lock-shaped premises (jammed belts, sealed vaults) that motivate the amount of maths but give the child no appetite. Use after Step 4 of story progression.
+description: Checks whether the characters in a story actually want something, or are only doing maths because a machine jammed and someone has to fix it. Point it at a story's opening and its reason for the activity.
 tools: Read, Glob, Grep
 ---
 

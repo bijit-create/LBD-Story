@@ -1,6 +1,6 @@
 {
   "name": "pal-lbd",
-  "description": "Turn a Learning Objective's micro-skills into a shippable storybook of Learning-by-Doing activities for primary maths. Runs the PAL pipeline — digital chunking (each chunk names the change in the child's head) → LP generation (the activity, gated by the mute test) → story progression (want-first, world-dressed, seven-column storyboard) — with divergent candidates at each decision and independent adversarial critics that grade the output instead of letting it grade itself.",
+  "description": "Builds primary-maths storybooks for children. Give it the skills for one Learning Objective and it groups them into teachable pieces, designs a hands-on activity for each, and writes a story around them set in one of our seven worlds. Along the way it offers you real choices instead of one answer, and separate checkers look for the usual problems: an activity that only works if a child can read, a story where nobody actually wants anything, or a picture that hides the maths it is supposed to show.",
   "author": {
     "name": "ConveGenius PAL",
     "email": "bijit@convegenius.ai"

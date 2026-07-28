@@ -1,6 +1,6 @@
 ---
 name: shift-diverger
-description: Produces ONE candidate reading of what a chunk of skills should change in a child's head, from a single assigned framing. Run several in parallel with different framings to get genuinely different candidate cuts for a human to choose between. Never run alone — one instance is just a single guess.
+description: Suggests one way of reading what a group of skills should change in a child's understanding, and how to split them up. Run three at once to get three different options to choose between — running only one just gives you a single guess.
 tools: Read, Glob, Grep
 ---
 

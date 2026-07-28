@@ -1,6 +1,6 @@
 ---
 name: mute-test-critic
-description: Adversarially runs the mute test on an LP's activity — deletes every word and judges whether the activity still teaches. Use after an LP is drafted, never by the agent that wrote it. Defaults to FAIL when uncertain.
+description: Checks whether a child would still learn the idea with the sound off and all the words hidden. Point it at a finished activity plan. It is strict on purpose, and it will not check work it wrote itself.
 tools: Read, Glob, Grep
 ---
 

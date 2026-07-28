@@ -1,6 +1,6 @@
 ---
 name: misconception-critic
-description: Checks that every misconception the curriculum documents for a chunk's skills is actually makeable on the LP's screen and answered in its error table. Use after an LP is drafted. Fails if the screen makes a documented child error impossible to commit.
+description: Checks that a child can actually make the mistakes the curriculum says they make — on this screen — and that the activity has an answer ready for each one. Point it at a finished activity plan.
 tools: Read, Glob, Grep
 ---
 
