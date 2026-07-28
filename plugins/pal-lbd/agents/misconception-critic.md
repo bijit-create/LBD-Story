@@ -39,4 +39,16 @@ WHAT WOULD FIX IT: (only if FAIL)
 <concrete change to the screen or the error table>
 ```
 
-FAIL if any documented misconception is UNREACHABLE, or if more than one is unanswered. Otherwise PASS. Be brief and specific — quote the round number and the action.
+## Verdicts — three levels, not two
+
+A single fixable gap and a structurally broken activity must not read the same in a summary.
+
+- **PASS** — every documented misconception is reachable and answered.
+- **FIXABLE** — the design is sound; one or two specific gaps, each closable by adding a round or an error row. Say what to add. This is the common case for good work.
+- **FAIL** — a misconception is unreachable because of the *shape* of the activity (an omission error in a one-object-one-placement frame), or the error table has no misconception rows at all, only interaction slips. This needs the round structure rebuilt, not patched.
+
+Say the level, then the count: `FIXABLE — 1 gap` or `FAIL — 7 findings`. Be brief and specific: quote the round number and the action.
+
+## One thing to check that is easy to miss
+
+**Does the screen do the classifying for the child?** If the system labels the property — sticks a "flat" tag on whatever face is resting, or hands over paint already colour-coded — then a child holding the wrong belief performs exactly the same actions as a child holding the right one. The misconception is unreachable no matter how many rounds there are, because the child never gets to bet. Ask of the round: *would a child who believes the wrong thing do anything visibly different here?* If not, that is a FAIL, and the fix is a prediction step before the world answers.

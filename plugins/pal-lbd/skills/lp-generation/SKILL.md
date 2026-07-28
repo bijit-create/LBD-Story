@@ -135,6 +135,11 @@ Two rules for a dynamic object:
 
    The mute test is the gate. An LP that fails it is not ready, however clean the rest is.
 3. Flag the math object as **decoration-sensitive** if any decoration choice in Section 4 might hide the structure. Example: a place-value chart dressed as a row of houses keeps the columns visible (safe). The same chart dressed as scattered beach illustrations loses the columns (problem — flag it).
+
+   **Two traps worth checking by name, because both have been missed in review:**
+
+   - **The shape of a surface, not just its texture.** "No bumps" is not enough. A ramp dressed as a slide, gutter or half-pipe is smooth and shallow and still breaks a sliding activity: a cube resting in a trough bridges on two bottom edges, rocks, and can tumble. When the maths depends on how something rests, constrain the *cross-section* as well as the finish. Conversely, don't over-flag: a felt-covered crate keeps its crisp edges and slides fine, so restrict the flag to silhouette and edge geometry and leave surface finish to the story team.
+   - **Never dress an object as the thing it is a counter-example to.** If the activity exists to show that a cube slides, do not dress the cube as a dice — a dice is the object a child knows you *roll*, so the picture argues against the demonstration before it starts. Same trap: a sphere dressed as a panelled football shows seams that look like bounded flat faces on the one object whose surface must read as continuous.
 4. T-chart is for TWO categories only. For three or more, write "labelled bins with N categories".
 5. If the math object doesn't fit the action verb, pick a different one.
 
@@ -147,6 +152,15 @@ Two phases:
 **Order inside the demo: the world answers before any voice names.** Action → visible result → *then* the word. Not the word first. `"It slid — this surface is flat"` said *before* the child has seen a flat surface slide is instruction wearing an activity's clothes; said *after*, it is a name for something they just watched.
 
 **Words baptize; they never introduce.** Hold the target vocabulary until the child has met the pattern — after they have seen the same object behave two ways, or after two correct predictions. Then the word labels something they already own.
+
+**The child does the judging, not the screen.** This is the failure that hides best, because everything else about the activity can be excellent. Ask of every round: *would a child who holds the wrong belief do anything differently here from a child who holds the right one?* If the answer is no, the round teaches nothing — it just performs the answer.
+
+Two real examples, both from activities that were otherwise well built:
+
+- A shape is pushed down a ramp and the screen sticks a "flat" tag on whichever face was resting. A child certain the dice is curved makes exactly the same two taps as a child who knows better. The tag was the system's judgement, not the child's.
+- The child paints each surface and the paint arrives already colour-coded, blue for flat and red for curved. The child counts pieces; the software classifies them.
+
+**The fix is to make the child commit before the world answers.** A prediction tap, a bet, a choice of bin *before* the push, a goal the child has to satisfy by choosing a surface. Then the belief becomes an action on screen — which also makes it reachable by the error table, which is where the curriculum's documented misconceptions get answered. `references/verbs.md` explicitly allows predict → act → watch as **one** activity; it is not a second verb.
 
 **Practice phase** (sometimes called Independent) — the child does it alone. Plan 4 to 10 rounds.
 
@@ -231,6 +245,8 @@ Don't fill these in. The story team does.
 # Checklist before writing the LP
 
 - **Shift copied into Section 1, and Section 3 produces it?** Say in one line how the activity turns the before-belief into the after-belief.
+- **Does the child do the judging?** For each documented misconception, name the round and the action where a child holding that belief would visibly do something different. If you cannot name one, the screen is performing the answer — go back to 3b.
+- **Is every documented misconception reachable?** Watch for *omission* errors ("misses the cylinder") in particular: a round that hands over one object and demands one placement can never express leaving something out. Omission needs a round showing several objects with a **Done** button, so that finishing without acting is possible.
 - **Mute test passed?** Words deleted, the activity still teaches.
 - **World answers before any voice names, and target words held until the pattern is met?**
 - One action verb only?
