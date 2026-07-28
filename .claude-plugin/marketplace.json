@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "convegenius-pal",
+  "description": "ConveGenius PAL content-automation plugins — the LBD pipeline for primary maths storybooks.",
+  "owner": {
+    "name": "ConveGenius PAL",
+    "email": "bijit@convegenius.ai"
+  },
+  "plugins": [
+    {
+      "name": "pal-lbd",
+      "description": "The PAL LBD pipeline: chunking → LP → story, with divergent candidates and adversarial critics.",
+      "author": {
+        "name": "ConveGenius PAL"
+      },
+      "category": "content",
+      "source": "./plugins/pal-lbd"
+    }
+  ]
+}

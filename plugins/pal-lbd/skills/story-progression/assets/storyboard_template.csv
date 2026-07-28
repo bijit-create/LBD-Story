@@ -1,0 +1,9 @@
+Screen,Scene No.,Scene Description,Visual Assets Needed,Voice Over,On-Screen Text,User Interaction
+Screen 1,1.0,Calm opening at a key location,"- setting- main characters",Narrator line,,Auto-transitions to next scene
+Screen 1,2.0,Beat two,- assets,Narrator line,,Auto-transitions
+Screen 1,3.0,Button,"- button: ""<curiosity hook>""",,,User clicks button to next screen
+Screen 2,1.0,Disruption appears,- assets,Narrator line,Character dialogue,Auto-transitions
+Screen 2,2.0,Button,"- button: ""<hook>""",,,User clicks button
+Screen 3,1.0,Setup: character explains the activity rule,- assets,,Character explains rule,Auto-transitions
+Screen 3,2.0,Button to launch activity,"- button: ""<launch hook>""",,,Click launches Activity 1 (LBD insert)
+Screen 4,1.0,Result: praise + unlock,- assets,Narrator line,Praise line,Auto-transitions
