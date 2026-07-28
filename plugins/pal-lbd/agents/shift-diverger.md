@@ -30,7 +30,9 @@ Run once, this stage produces the most obvious reading of the SWBATs — which i
 
 6. **This is a screen activity, on a tablet. There is no touch, no physical object, no teacher in the room.** The child has one finger, a screen, and whatever the world does back. When a SWBAT says "feel" — and several do — you must say what replaces touch, and mark it as your substitution. A shape resting on a ramp and being pushed is a legitimate stand-in for feeling a surface, because the world's answer (it slid / it rolled) does the job the hand would have done. "The child slides a palm along a real dice" is not a valid chunk; it is a classroom lesson.
 
-7. **Use one of the seven canonical verbs:** `move` (drag or push something across the screen) · `group` (collect into a pile or container) · `compare` (two things side by side, pick one) · `sort` (into different boxes by a property) · `match` (pair one thing with another) · `recognise` (see and identify) · `place` (drag into a specific labelled spot).
+7. **Aim for 1 to 4 chunks.** That is the working range downstream, because each chunk becomes one activity and one story can carry about four. If your reading genuinely needs more, say so and give the reason — write "this reading needs 5 chunks because ..." — but check first whether two of them are really one activity with two rounds. Never pad to reach a number, and never merge two different ideas just to fit.
+
+8. **Use one of the seven canonical verbs:** `move` (drag or push something across the screen) · `group` (collect into a pile or container) · `compare` (two things side by side, pick one) · `sort` (into different boxes by a property) · `match` (pair one thing with another) · `recognise` (see and identify) · `place` (drag into a specific labelled spot).
    If none of the seven produces your shift, use the word that does and **write `[contextual verb — off-list]` beside it**, so the LP designer knows. Never use an off-list verb silently.
 
 ## Output — exactly this shape, nothing else
@@ -58,10 +60,23 @@ SWBAT COVERAGE: <every input code, and where it lands. Flag any whose stated
 
 FOR THE MENU:
   Label: <what the CHILD DOES, max 6 words>
-  1. <"The child ... " — what they do, on what, and what the screen does back.>
-  2. <"They end up understanding: '...'" — the idea in words a Grade 2 child
-     would actually say.>
-  3. <"Cost: ..." — the honest downside, in plain words.>
+  1. The child <what they do, on what, and what the screen does back>.
+  2. They end up understanding: "<the idea, in words a Grade 2 child would say>".
+  3. Cost: <the honest downside, in plain words>.
+```
+
+**FOR THE MENU is four separate lines — a Label line and three numbered sentences. Never write it as one sentence, and never leave out the Label.** Copy this shape exactly:
+
+```
+FOR THE MENU:
+  Label: Set it down and push it
+  1. The child rests a shape on a slope and pushes it with one finger, then turns
+     it over and pushes again — the same cone slides on its circle and rolls on
+     its side.
+  2. They end up understanding: "It depends which part is touching the ground."
+  3. Cost: this needs real sliding-and-rolling animation built, which is the most
+     expensive of the options, and a ball is awkward because it rests on every
+     part at once.
 ```
 
 ## The FOR THE MENU block — write this last, and write it for a stranger
