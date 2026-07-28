@@ -38,6 +38,8 @@ Turns a Learning Objective's micro-skills into a shippable storybook of Learning
 
 Then `/lbd-run` with an LO's skills pasted in.
 
+**→ Full build guide for the team: [USAGE.md](USAGE.md)** — install, build a whole story, build part by part, and the other tools.
+
 Requires Claude Code (CLI, desktop, or claude.ai/code). Runs on your Claude subscription — no API key.
 
 ## Input format
